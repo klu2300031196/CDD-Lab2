@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------->8
+[2025-11-28T03:53:29.702550424Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/LENOVO/.docker/contexts
+[2025-11-28T03:53:29.722729132Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/LENOVO/.docker/contexts os.Symlink <HOME>/.docker/contexts -> /mnt/c/Users/LENOVO/.docker/contexts
+-------------------------------------------------------------------------------->8
+[2025-11-28T03:53:30.431052771Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/LENOVO/.aws, linkPath = <HOME>/.aws
+-------------------------------------------------------------------------------->8
+[2025-11-28T03:53:31.287801658Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/LENOVO/.azure, linkPath = <HOME>/.azure
+-------------------------------------------------------------------------------->8
+[2025-11-28T03:53:32.061329498Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/LENOVO/.docker/features.json, linkPath = ~/.docker/features.json
